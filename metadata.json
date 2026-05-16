@@ -1,0 +1,8 @@
+{
+  "name": "Solution-Électricité",
+  "description": "Site vitrine professionnel pour Solution-Électricité - Experts en électricité à Saint-Dié + 50km. Dépannage 24/7, devis gratuit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
